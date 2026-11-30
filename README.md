@@ -164,8 +164,6 @@ Developed by **Annur Nasuha** as a Final Year Project.
 
 GitHub: [@annurnasuha01-wq](https://github.com/annurnasuha01-wq)
 
-I am currently looking for an **internship opportunity**. Feel free to contact me through GitHub.
-
 ---
 
 © 2026 Annur Nasuha. All rights reserved.
