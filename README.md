@@ -2,7 +2,7 @@
 
 A web-based hotel reservation system built with **PHP** and **MySQL**, designed with security as the main focus. The project shows how common web attacks can be prevented using secure coding practices.
 
-| Cybersecurity-focused web development
+> Final Year Project | Cybersecurity-focused web development
 
 ![Home page](screenshots/index.png)
 
@@ -19,6 +19,7 @@ The main goal is to build a **secure version** of a hotel booking system and pro
 ## ✨ Features
 
 **For users**
+
 - Register and log in with a secure account
 - Pick check-in and check-out dates, then see which rooms are free (live check with AJAX)
 - Choose from four room categories: Single, Double, Suite and Presidential
@@ -29,6 +30,7 @@ The main goal is to build a **secure version** of a hotel booking system and pro
 - Log out with a confirmation step
 
 **For admins**
+
 - Admin-only room management page
 - Add, edit and delete rooms (room number, category, price in MYR per night)
 - Upload a room image (JPG, PNG or WEBP)
@@ -36,6 +38,7 @@ The main goal is to build a **secure version** of a hotel booking system and pro
 - See live room status (vacant or booked) in one inventory table
 
 **Other highlights**
+
 - Password strength indicator and show / hide password button
 - Modern, responsive glass-style user interface
 
@@ -45,8 +48,8 @@ The main goal is to build a **secure version** of a hotel booking system and pro
 
 ### Login and Registration
 
-| Login | Register |
-|-------|----------|
+| Login                                | Register                                   |
+| ------------------------------------ | ------------------------------------------ |
 | ![Login page](screenshots/login.png) | ![Register page](screenshots/register.png) |
 
 ### User Pages
@@ -71,12 +74,12 @@ The main goal is to build a **secure version** of a hotel booking system and pro
 
 The system defends against four attacks:
 
-| # | Attack | How It Is Prevented |
-|---|--------|---------------------|
-| 1 | **SQL Injection** | PDO prepared statements with bound parameters, emulated prepares turned off, generic login error messages, login lockout after repeated failed attempts |
-| 2 | **Stored XSS** | Output encoding with `htmlspecialchars()` on every page where data is displayed, plus a Content Security Policy header |
-| 3 | **Reflected XSS** | All messages and user-related output are escaped before display, input is trimmed and validated |
-| 4 | **Broken Access Control** | Role (`is_admin`) is stored in the server session and checked on every request; admin pages cannot be opened by normal users, and users can only change their own bookings |
+| #   | Attack                    | How It Is Prevented                                                                                                                                                        |
+| --- | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | **SQL Injection**         | PDO prepared statements with bound parameters, emulated prepares turned off, generic login error messages, login lockout after repeated failed attempts                    |
+| 2   | **Stored XSS**            | Output encoding with `htmlspecialchars()` on every page where data is displayed, plus a Content Security Policy header                                                     |
+| 3   | **Reflected XSS**         | All messages and user-related output are escaped before display, input is trimmed and validated                                                                            |
+| 4   | **Broken Access Control** | Role (`is_admin`) is stored in the server session and checked on every request; admin pages cannot be opened by normal users, and users can only change their own bookings |
 
 ### Additional protections
 
@@ -98,29 +101,30 @@ The system defends against four attacks:
 
 ## 🧰 Tech Stack
 
-| Area | Technology |
-|------|------------|
-| Backend | PHP (PDO) |
-| Database | MySQL |
-| Frontend | HTML, CSS, JavaScript |
-| Data exchange | AJAX with JSON |
-| Local server | XAMPP / WAMP / any Apache + MySQL setup |
+| Area          | Technology                              |
+| ------------- | --------------------------------------- |
+| Backend       | PHP (PDO)                               |
+| Database      | MySQL                                   |
+| Frontend      | HTML, CSS, JavaScript                   |
+| Data exchange | AJAX with JSON                          |
+| Local server  | XAMPP / WAMP / any Apache + MySQL setup |
 
 ---
 
 ## 📂 Main Files
 
-| File | Purpose |
-|------|---------|
-| `config.php` | Database connection, secure session setup, CSRF functions, validation and login throttling |
-| `index.php` | Landing page and role-based redirect |
-| `register.php` | User registration with validation and password hashing |
-| `login.php` | Secure login |
-| `logout.php` | Logout with confirmation |
-| `dashboard.php` | User profile, booking history, cancel and delete-history actions |
-| `bookings.php` | Create and edit bookings, with room selection and double booking check |
-| `rooms.php` | Admin-only room management (add, edit, delete, image upload, availability) |
-| `check_availability.php` | JSON endpoint that returns the rooms already booked for the chosen dates |
+| File                     | Purpose                                                                                    |
+| ------------------------ | ------------------------------------------------------------------------------------------ |
+| `config.php`             | Database connection, secure session setup, CSRF functions, validation and login throttling |
+| `index.php`              | Landing page and role-based redirect                                                       |
+| `register.php`           | User registration with validation and password hashing                                     |
+| `login.php`              | Secure login                                                                               |
+| `logout.php`             | Logout with confirmation                                                                   |
+| `dashboard.php`          | User profile, booking history, cancel and delete-history actions                           |
+| `bookings.php`           | Create and edit bookings, with room selection and double booking check                     |
+| `rooms.php`              | Admin-only room management (add, edit, delete, image upload, availability)                 |
+| `database.sql`           | Database structure and sample data (import this first)                                     |
+| `check_availability.php` | JSON endpoint that returns the rooms already booked for the chosen dates                   |
 
 ---
 
@@ -128,7 +132,8 @@ The system defends against four attacks:
 
 1. **Install** XAMPP (or any Apache + PHP + MySQL stack).
 2. **Copy** the project folder into `htdocs`.
-3. **Create** a MySQL database named `hotel_reservation_db` with the tables `users`, `rooms` and `bookings`.
+3. **Import** `database.sql` in phpMyAdmin (Import → choose file → Go). It creates the database `hotel_reservation_db`, the tables `users`, `rooms` and `bookings`, and some sample rooms.
+   Demo admin login: `admin` / `Admin@12345` (change this password after the first login).
 4. **Create** a `logs` folder (one level above the project files) so errors can be saved to `logs/error.log`.
 5. **Check** the database settings in `config.php`.
 6. **Open** `http://localhost/<your-folder>/index.php` in your browser.
@@ -162,9 +167,7 @@ Before going live (production), I plan to:
 
 Developed by **Annur Nasuha** as a Final Year Project.
 
-GitHub: [@annurnasuha01-wq](https://github.com/annurnasuha01-wq)
-
----
+## GitHub: [@annurnasuha01-wq](https://github.com/annurnasuha01-wq)
 
 © 2026 Annur Nasuha. All rights reserved.
 This repository is shared to show the project. Please contact the author before reusing the code.
