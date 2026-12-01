@@ -165,7 +165,7 @@ Before going live (production), I plan to:
 
 ## 👨‍💻 Author
 
-Developed by **Annur Nasuha** as a Final Year Project.
+Developed by **Annur Nasuha**.
 
 ## GitHub: [@annurnasuha01-wq](https://github.com/annurnasuha01-wq)
 
