@@ -2,7 +2,7 @@
 
 A web-based hotel reservation system built with **PHP** and **MySQL**, designed with security as the main focus. The project shows how common web attacks can be prevented using secure coding practices.
 
-> Final Year Project | Cybersecurity-focused web development
+> | Cybersecurity-focused web development
 
 ![Home page](screenshots/index.png)
 
